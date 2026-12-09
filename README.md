@@ -121,6 +121,3 @@ MCP_AI_AGENT/
 - Results are time-sensitive and should be fact-checked before publication.
 - `output/`, `.env`, `.venv/`, and runtime cache files are excluded by Git.
 
-## License
-
-Add a license file before publishing this repository for public reuse.
