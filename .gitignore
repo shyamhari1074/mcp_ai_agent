@@ -9,8 +9,7 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# Generated project output
-output/
+# Runtime and generated cache data
 .adk/
 
 # Editor and OS files
